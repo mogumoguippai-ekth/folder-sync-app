@@ -23,7 +23,7 @@
 ### Python環境での実行
 
 ```bash
-git clone https://github.com/あなたのユーザー名/folder-sync-app.git
+git clone https://github.com/mogumoguippai-ekth/folder-sync-app.git
 cd folder-sync-app
 python main.py
 ```
@@ -40,3 +40,10 @@ python main.py
 ## ライセンス
 
 MIT License
+
+
+### **requirements.txtの更新*ンは標準ライブラリの用
+# 追加の依存関プシ係は不要
+
+# 開発用（オプシン）
+# pyinstal=5.0.0
